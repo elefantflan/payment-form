@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <form action="index.html/payment-form" method="post">
+        Required fields are marked with 
+        <strong>
+                <span class="imp" aria-label="required">
+                    *
+                </span>
+        </strong>
+
+        <span class="hover-text">Required to proceed.</span>
+
+        <section>
+            <h1>Contact Information</h1>
+            <fieldset>
+                <legend>Title</legend>
+                <ul>
+                    <li></li>
+                        <input type="radio" name="ace" id="ace" value="A">
+                        <label for="ace">
+                            <span>Ace</span>
+                        </label>
+                    </li>
+                    <li>
+                        <input type="radio" name="king" id="king" value="K">
+                        <label for="king">
+                            <span>King</span>
+                        </label>
+                    </li>
+                    <li>
+                        <input type="radio" name="queen" id="queen" value="Q">
+                        <label for="queen">
+                            <span>Queen</span>
+                        </label>
+                    </li>
+                </ul>
+            </fieldset>
+            <p>
+                <label for="first-name">
+                    <span>First Name:</span>
+                    <strong>
+                        <span class="imp" aria-label="required">
+                            *
+                        </span>
+                    </strong>
+                </label>
+                <input type="text" class="name" name="name" id="first-name" placeholder="First" required>
+            </p>
+            <p>
+                <label for="last-name">
+                    <span>Last Name:</span>
+                    <strong>
+                        <span class="imp" aria-label="required">
+                            *
+                        </span>
+                    </strong>
+                </label>
+                <input type="text" class="name" name="name" id="name" placeholder="Last" required>
+            </p>
+            <p>
+                <label for="email">
+                    <span>Email:</span>
+                    <strong><span class="imp" aria-label="required"></span></strong>
+                </label>
+                <input type="email" name="email" id="email" placeholder="example@example.com" required>
+            </p>
+            <p>
+                <lable for="tel">
+                    <span>Mobile Number:</span>
+                    <strong>
+                        <span class="imp" aria-label="required">
+                            *
+                        </span>
+                    </strong>
+                </lable>
+                <input type="tel" name="tel" id="tel" placeholder="000-000-0000"required>    
+            </p>
+            <p>
+                <label for="address">
+                    <span>Address:</span>
+                    <strong>
+                        <span class="imp" aria-label="required">
+                            *
+                        </span>
+                    </strong>
+                </label>
+                <input type="text" name="address" id="address" placeholder="Street" required>
+                <label for="apt">
+                    <span>Apt:</span>
+                    <strong>
+                        <span class="imp" aria-label="required">
+                            *
+                        </span>
+                    </strong>
+                </label>
+                <input type="text" class="apt" name="apt" id="apt" required>
+            <p>
+                <label for="city">
+                    <span>City:</span>
+                    <strong>
+                        <span class="imp" aria-label="required">
+                            *
+                        </span>
+                    </strong>
+                </label>
+                <select name="city" id="city" required>
+                    <option value="select">Select</option>
+                    <option value="la">Los Angeles</option>
+                    <option value="ny">New York</option>
+                    <option value="denver">Denver</option>
+                    <option value="orlando">Orlando</option>
+                    <option value="glendale">Glendale</option>
+                    <option value="juno">Juno</option>
+                </select>
+                <lable for="zip">
+                    <span>Zip:</span>
+                    <strong>
+                        <span class="imp" aria-label="required">
+                            *
+                        </span>
+                    </strong>
+                </lable>
+                <input type="number" name="zip" id="zip" placeholder="00000" required>
+            </p>
+        </section>
+        <p>
+            <input type="checkbox" class="checkbox" name="mail=bill" id="mail=bill">
+            <label for="mail=bill">
+                <span>My mailing address is the same as billing</span>
+            </label>
+
+        </p>
+        <section>
+            <h1>Payment Method</h1>
+            <label for="card">
+                <span>Card Type:</span>
+                <strong>
+                    <span class="imp" aria-label="required">
+                        *
+                    </span>
+                </strong>
+            </label>
+            <select name="card" id="card" required>
+                <option value="select">Select</option>
+                <option value="master">Master Card</option>
+                <option value="visa">Visa</option>
+                <option value="ae">American Express</option>
+                <option value="discover">Discover</option>
+            </select>
+            <p>
+                <label for="card-num">
+                    <span>Card Number:</span>
+                    <strong>
+                        <span class="imp" aria-label="required">
+                            *
+                        </span>
+                    </strong>
+                </label>
+                <input type="number" name="card#" id="card-num" placeholder="0000 0000 0000 0000" required>
+            </p>
+            <p>
+                <label for="cvc">
+                    <span>CVC:</span>
+                    <strong>
+                        <span class="imp" aria-label="required">
+                            *
+                        </span>
+                    </strong>
+                </label>
+                <input type="number" name="cvc" id="cvc" placeholder="000" required>
+            </p>
+            <p>
+                <label for="exp-date">
+                    <span>Expiration:</span>
+                    <strong>
+                        <span class="imp" aria-label="required">
+                            *
+                        </span>
+                    </strong>
+                </label>
+                <input type="number" name="exp" id="exp-date" placeholder="MM/YY" required>
+            </p>
+            <p>
+                <label for="zipcode">
+                    <span>Zipcode:</span>
+                    <storng>
+                        <span class="imp" aria-label="required">
+                            *
+                        </span>
+                    </storng>
+                </label>
+                <input type="number" name="zip" id="zipcode" placeholder="00000" required>
+            </p>
+            <h4>Billing Address</h4>
+            <p>
+                <label for="billadd">
+                    <span>Address:</span>
+                    <strong>
+                        <span class="imp" aria-label="required">
+                            *
+                        </span>
+                    </strong>
+                </label>
+                <input type="text" name="billing address" id="billadd" placeholder="Street" required>
+                <label for="billapt">
+                    <span>Apt:</span>
+                    <strong>
+                        <span class="imp" aria-label="required">*</span>
+                    </strong>
+                </label>
+                <input type="number" class="apt" name="billing apt" id="billapt" required>
+            </p>
+
+            <p>
+                <label for="billcity">
+                    <span>City:</span>
+                    <strong>
+                        <span class="imp" aria-label="required">*</span>
+                    </strong>
+                </label>
+                <select name="billing city" id="billcity" required>
+                    <option value="select">Select</option>
+                    <option value="la">Los Angeles</option>
+                    <option value="ny">New York</option>
+                    <option value="denver">Denver</option>
+                    <option value="orlando">Orlando</option>
+                    <option value="glendale">Glendale</option>
+                    <option value="juno">Juno</option>
+                </select>
+                <label for="billzip">
+                    <span>Zipcode:</span>
+                    <strong>
+                        <span class="imp" aria-label="required">*</span>
+                    </strong>
+                </label>
+                <input type="number" name="billing zipcode" id="billzip" placeholder="00000" required>
+            </p>
+        </section>
+        <button type="submit">Confirm Payment</button>
+    </form>
+</body>
+</html>

@@ -1,0 +1,101 @@
+:root{
+    --boldcolor: rgb(92, 146, 208);
+    text-align: center;
+    padding: 10vh 0 10vh 0;
+    background-color: var(--boldcolor);
+}
+
+form {
+    box-sizing: border-box;
+    display:inline-block;
+    text-align: left;
+    font-family: 'Times New Roman', Times, serif;
+    border: 1px solid #cccccc;
+    border-radius: 1em;
+    padding:30px 70px 50px 70px;
+    background-color: white;
+}
+
+section{
+    margin: 30px 0 40px 0;
+}
+
+p+p{
+    margin-top: 20px;
+}
+
+h1,
+h4{
+    color: var(--boldcolor);
+}
+
+
+fieldset{
+    box-sizing: content-box;
+    border:1px solid #cccccc;
+    border-radius:1.5em;
+    padding: 10px;
+}
+
+legend{
+    text-align: left;
+    font-size: 1.5em;
+    color: var(--boldcolor);
+}
+
+ul{
+    list-style-type: none;
+    margin-left:20px;
+    padding:0px;
+}
+
+label {
+    vertical-align: top;
+}
+
+input:focus {
+    outline-style: solid;
+    outline-color: black;
+    box-shadow: rgba(168, 216, 255, 0.407) 0px 5px 10px 0px;
+}
+
+.name{
+    max-width: 100%;
+}
+
+.checkbox{
+    margin: 0 0 0 0;
+    padding: 0;
+}
+
+.imp{
+    color:red;
+}
+
+.apt{
+    width:30px
+}
+
+.hover-text{
+    /* hides text by default */
+    display:none;
+    position:absolute;
+    background-color:#333;
+    color:white;
+    padding: 5px 10px;
+    border-radius:4px;
+    /* prevents text from wrapping */
+    white-space: nowrap;
+    /* ensures text appears above content */
+    z-index:1;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%)
+}
+
+.imp:hover .hover-text{
+    /* .imp text shows on hover */
+    /* display:block; */
+      /* Or use:  */
+      visibility: visible; opacity: 1; transition: opacity 0.3s; 
+}
